@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Showrov Ghosh Roy — UI/UX & Product Designer</title>
+  <meta name="description" content="Showrov Ghosh Roy is a UI/UX and digital product designer at EchoLogyx Ltd., based in Chittagong, Bangladesh." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="shortcut icon" href="assets/images/picture.jpg" type="image/x-icon" />
+</head>
+<body>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <a href="#top" class="logo">Showrov<span>.</span></a>
+
+    <nav class="nav" id="siteNav" aria-label="Primary">
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+      </button>
+      <a class="btn btn-solid header-cta" href="https://drive.google.com/file/d/1ob1ooZlcKjE2ppuP_4Dy7rvgYyInHFxp/view?usp=drive_link" target="_blank" rel="noopener">Download CV</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <p class="eyebrow reveal">Product Designer — Chittagong, Bangladesh</p>
+
+      <h1 class="hero-name">
+        <span class="line reveal">Showrov</span>
+        <span class="line reveal delay-1">Ghosh&nbsp;Roy</span>
+      </h1>
+
+      <div class="hero-sub reveal delay-2">
+        <p class="hero-role">I design <span class="rotator" id="rotator">interfaces</span></p>
+        <p class="hero-blurb">
+          UI/UX and digital product designer at <a href="https://www.echologyx.com" target="_blank" rel="noopener">EchoLogyx&nbsp;Ltd.</a>,
+          crafting clear, engaging experiences that help products convert and people enjoy the ride.
+        </p>
+      </div>
+
+      <div class="hero-actions reveal delay-3">
+        <a href="#contact" class="btn btn-solid">Hire me</a>
+        <a href="#work" class="btn btn-ghost">View work</a>
+        <div class="status"><span class="status-dot"></span>Available for freelance</div>
+      </div>
+
+      <div class="hero-meta reveal delay-3">
+        <div class="meta-item"><strong>15+</strong><span>Projects finished</span></div>
+        <div class="meta-item"><strong>25+</strong><span>Happy clients</span></div>
+        <div class="meta-item"><strong>1+</strong><span>Years experience</span></div>
+      </div>
+
+      <a href="#work" class="scroll-hint" aria-label="Scroll to work">
+        <span class="scroll-line"></span>Scroll
+      </a>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>UI Design</span><i>✦</i><span>UX Research</span><i>✦</i><span>Prototyping</span><i>✦</i><span>Design Systems</span><i>✦</i><span>Wireframing</span><i>✦</i><span>Visual Design</span><i>✦</i>
+        <span>UI Design</span><i>✦</i><span>UX Research</span><i>✦</i><span>Prototyping</span><i>✦</i><span>Design Systems</span><i>✦</i><span>Wireframing</span><i>✦</i><span>Visual Design</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= WORK ================= -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects</h2>
+      </div>
+
+      <!-- Replace the placeholder cards below with your real case studies.
+           Swap the .card-media div for an <img> of each project. -->
+      <div class="work-stack">
+        <article class="work-card reveal">
+          <div class="card-media" data-label="Case study">
+            <img src="assets/images/project-1.jpg" alt="" onerror="this.remove()" />
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>SaaS Dashboard Redesign</h3>
+              <span class="card-year">2026</span>
+            </div>
+            <p>End-to-end redesign of an analytics dashboard — clearer hierarchy, a calmer visual system, and faster paths to key actions.</p>
+            <ul class="tags"><li>UI Design</li><li>Design System</li><li>Figma</li></ul>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="card-media" data-label="Case study">
+            <img src="assets/images/project-2.jpg" alt="" onerror="this.remove()" />
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>E-commerce Checkout Flow</h3>
+              <span class="card-year">2025</span>
+            </div>
+            <p>Streamlined a multi-step checkout with A/B-tested variants at EchoLogyx — fewer fields, clearer progress, higher completion.</p>
+            <ul class="tags"><li>UX</li><li>CRO</li><li>Prototyping</li></ul>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="card-media" data-label="Case study">
+            <img src="assets/images/project-3.jpg" alt="" onerror="this.remove()" />
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Mobile Banking Concept</h3>
+              <span class="card-year">2025</span>
+            </div>
+            <p>A concept app exploring approachable finance UI — friendly onboarding, glanceable balances, and thumb-first navigation.</p>
+            <ul class="tags"><li>Mobile UI</li><li>Wireframing</li><li>User Research</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="section-foot reveal">
+        <a class="btn btn-ghost" href="https://dribbble.com/turjoghoshroy" target="_blank" rel="noopener">More on Dribbble ↗</a>
+        <a class="btn btn-ghost" href="https://www.behance.net/turjoghoshroy" target="_blank" rel="noopener">Behance ↗</a>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow">About me</p>
+        <h2>Introduction</h2>
+      </div>
+
+      <div class="about-grid">
+        <figure class="about-photo reveal">
+          <img src="assets/images/picture.jpg" alt="Portrait of Showrov Ghosh Roy"
+               onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-fallback',textContent:'SGR'}))" />
+        </figure>
+
+        <div class="about-text reveal delay-1">
+          <p class="lede">
+            I'm a multi-faceted designer specializing in UI/UX, visual design, and digital product design.
+            Currently I work at <strong>EchoLogyx Ltd.</strong> while studying Computer Science at
+            Premier University, Chittagong.
+          </p>
+          <p>
+            I'm passionate about creating interactive, engaging digital experiences — from first wireframe
+            to polished design system — and about working with committed people inside competitive,
+            progressive teams.
+          </p>
+
+          <div class="skills">
+            <div class="skill-group">
+              <h4>Design</h4>
+              <ul><li>UI Design</li><li>Wireframing</li><li>Prototyping</li><li>Design Systems</li><li>User Research</li></ul>
+            </div>
+            <div class="skill-group">
+              <h4>Web</h4>
+              <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+            <div class="skill-group">
+              <h4>Soft skills</h4>
+              <ul><li>Problem solving</li><li>Team player</li><li>Communication</li><li>Adaptability</li></ul>
+            </div>
+          </div>
+
+          <a class="btn btn-solid" href="https://drive.google.com/file/d/1ob1ooZlcKjE2ppuP_4Dy7rvgYyInHFxp/view?usp=drive_link" target="_blank" rel="noopener">Download CV ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <p class="eyebrow">Where I've worked</p>
+        <h2>Experience</h2>
+      </div>
+
+      <div class="xp-list">
+        <div class="xp-row reveal">
+          <div class="xp-when">2025 — Present</div>
+          <div class="xp-what">
+            <h3>UI/UX Designer — EchoLogyx Ltd.</h3>
+            <p>Designing and testing user experiences for global clients — experimentation-driven design, conversion-focused UI, and rapid prototyping.</p>
+          </div>
+        </div>
+        <div class="xp-row reveal">
+          <div class="xp-when">2024 — Present</div>
+          <div class="xp-what">
+            <h3>Freelance Designer</h3>
+            <p>UI, visual, and product design for 25+ happy clients across web and mobile.</p>
+          </div>
+        </div>
+        <div class="xp-row reveal">
+          <div class="xp-when">Ongoing</div>
+          <div class="xp-what">
+            <h3>B.Sc. in Computer Science — Premier University, Chittagong</h3>
+            <p>Building an engineering foundation alongside design practice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <p class="eyebrow reveal">Get in touch</p>
+      <h2 class="contact-title reveal">Have a project<br/>in mind?</h2>
+      <a class="contact-mail reveal delay-1" href="mailto:turjoghoshroy@gmail.com">turjoghoshroy@gmail.com</a>
+
+      <div class="contact-meta reveal delay-2">
+        <a href="tel:+8801623742981">+880 1623-742981</a>
+        <span>·</span>
+        <span>Chittagong, Bangladesh</span>
+      </div>
+
+      <div class="socials reveal delay-2">
+        <a href="https://www.linkedin.com/in/showrovghoshroy/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://dribbble.com/turjoghoshroy" target="_blank" rel="noopener">Dribbble</a>
+        <a href="https://www.behance.net/turjoghoshroy" target="_blank" rel="noopener">Behance</a>
+        <a href="https://github.com/Showrovghoshroy" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Showrov Ghosh Roy</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
